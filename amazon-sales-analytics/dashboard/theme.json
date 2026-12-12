@@ -1,0 +1,69 @@
+{
+  "name": "AmazonSalesTheme",
+  "dataColors": [
+    "#232F3E",
+    "#FF9900",
+    "#146EB4",
+    "#5B6B7C",
+    "#1F7A5C",
+    "#E8A33D",
+    "#C2483D",
+    "#8FA3B8"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#232F3E",
+  "tableAccent": "#FF9900",
+  "good": "#1F7A5C",
+  "neutral": "#E8A33D",
+  "bad": "#C2483D",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#232F3E"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#4B5563"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 24,
+      "color": "#232F3E"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E5E7EB"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

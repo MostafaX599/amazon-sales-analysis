@@ -1,0 +1,11 @@
+-- Optional. These are NOT inside dashboard.pbix: the current visuals use aggregations plus filters.
+-- Add each with Modeling > New measure on table Sheet1.
+Orders = COUNTROWS ( Sheet1 )
+Gross Order Value = SUM ( Sheet1[Total Sales] )
+Completed Revenue = CALCULATE ( [Gross Order Value], KEEPFILTERS ( Sheet1[Status] = "Completed" ) )
+Pending Value = CALCULATE ( [Gross Order Value], KEEPFILTERS ( Sheet1[Status] = "Pending" ) )
+Cancelled Value = CALCULATE ( [Gross Order Value], KEEPFILTERS ( Sheet1[Status] = "Cancelled" ) )
+Completed Orders = CALCULATE ( [Orders], KEEPFILTERS ( Sheet1[Status] = "Completed" ) )
+Completed AOV = DIVIDE ( [Completed Revenue], [Completed Orders] )
+Completion Rate = DIVIDE ( [Completed Orders], [Orders] )
+Cancellation Rate = DIVIDE ( CALCULATE ( [Orders], KEEPFILTERS ( Sheet1[Status] = "Cancelled" ) ), [Orders] )
